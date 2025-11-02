@@ -1,0 +1,16 @@
+{
+  "description": "Configuration pour le filtrage automatique des ligues par progression",
+  "version": "2.0.0",
+  "filterMode": "auto",
+  "progressRange": {
+    "min": 40,
+    "max": 50
+  },
+  "notes": [
+    "Le filtrage est AUTOMATIQUE basé sur league_progress_percent",
+    "Les ligues avec progression entre 40% et 50% sont automatiquement conservées",
+    "Aucune liste de ligues n'est nécessaire - le système analyse automatiquement toutes les ligues",
+    "Vous pouvez ajuster min et max pour changer la plage de progression acceptée"
+  ]
+}
+
